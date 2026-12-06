@@ -3,9 +3,9 @@
     {
       "id": 1,
       "site-name": "Modulus at OSU",
-      "site-url": "https://app.modulus-learning.org",
+      "site-url": "https://osu-app.modulus-learning.org",
       "organization": "Ohio State University",
-      "contact": "alice@example.com"
+      "contact": "snapp@math.ohio-state.edu"
     },
     {
       "id": 2,
@@ -16,13 +16,20 @@
     },
     {
       "id": 3,
+      "site-name": "Modulus Reference",
+      "site-url": "https://app.modulus-learning.org",
+      "organization": "Modulus Reference Installation",
+      "contact": "anthony@infonomic.io"
+    },
+    {
+      "id": 4,
       "site-name": "Modulus development",
       "site-url": "https://modulus.infonomic.local:3000",
       "organization": "Infonomic",
       "contact": "carol@example.com"
     },
     {
-      "id": 4,
+      "id": 5,
       "site-name": "Modulus development (localhost)",
       "site-url": "http://localhost:3000",
       "organization": "Infonomic",
